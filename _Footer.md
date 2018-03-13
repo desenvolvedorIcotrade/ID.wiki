@@ -1,4 +1,4 @@
-[limbo]<img class="irc_mi" src="http://www.playdead.com/css/img/inside/gifs/gif5.gif" onload="typeof google==='object'&amp;&amp;google.aft&amp;&amp;google.aft(this)" width="304" height="156" style="margin-top: 119px;" alt="Resultado de imagem para gif limbo">
+
 
 
 
@@ -12,9 +12,6 @@
 
 
 
-
-
-<img class="irc_mi" src="http://i2.wp.com/blog.kodable.com/wp-content/uploads/2017/10/Apply-1.gif?resize=525%2C349" onload="typeof google==='object'&amp;&amp;google.aft&amp;&amp;google.aft(this)" width="304" height="202" style="margin-top: 96px;" alt="Resultado de imagem para gif visual code">
 
 
 
