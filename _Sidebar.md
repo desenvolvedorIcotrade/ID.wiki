@@ -1,1 +1,1 @@
-<img class="irc_mi" src="https://media.giphy.com/media/okWBoA4V8EGxW/giphy.gif" alt="Imagem relacionada" onload="typeof google==='object'&amp;&amp;google.aft&amp;&amp;google.aft(this)" width="304" height="203" style="margin-top: 116px;">
+[Cadastro para Desenvolvedores!](https://accounts.inlocomedia.com/pt-BR/publishers/sign_up/90e10f98d755e9e5b260b2c7ad5225fb03ade68621e43205ff357a04b66024e4)
