@@ -28,3 +28,15 @@ Atendimento personalizado e relatórios
 
 
 <img class="irc_mi" src="https://media.giphy.com/media/s3bEJnMufgmLm/giphy.gif" alt="Resultado de imagem para gif visual code" onload="typeof google==='object'&amp;&amp;google.aft&amp;&amp;google.aft(this)" width="304" height="166" style="margin-top: 114px;">
+query {
+    organization(login:"github") {
+    members(first: 100) {
+      edges {
+        node {
+          name
+          avatarUrl
+        }
+      }
+    }
+  }
+}
