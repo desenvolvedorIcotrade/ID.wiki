@@ -1,0 +1,1 @@
+<img class="irc_mi" src="https://pa1.narvii.com/6356/bb56f48d5d02968b93ff9ebf4a64783d338613b2_hq.gif" onload="typeof google==='object'&amp;&amp;google.aft&amp;&amp;google.aft(this)" width="304" height="304" style="margin-top: 25px;" alt="Resultado de imagem para aplicativos gif">
